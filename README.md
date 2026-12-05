@@ -34,3 +34,12 @@
   * `lab_5_index.sql` — створення індексу `idx_users_name`
   * `lab_5_explain.sql` — аналіз запиту за допомогою EXPLAIN та створення індексу `idx_products_name`
 * Додано файл аналізу планів виконання запиту: `4_explain_analysis.md`
+## Лабораторна робота 6
+* Створено директорію зі скриптами: `/lab-work-06/`
+* Додано DCL-скрипти управління доступом:
+  * `lab_6_basic_dcl.sql` — створення користувача `web_client` з правом `SELECT` на таблицю `Products`
+  * `lab_6_security.sql` — політика мінімальних привілеїв для користувача `app_backend`
+  * `lab_6_security_test.sql` — перевірка дозволених і заборонених операцій від імені `app_backend`
+* Додано скрипти SQL/JSON:
+  * `lab_6_basic_json.sql` — формування JSON-об'єкта з даними користувача (`JSON_OBJECT`)
+  * `lab_6_complex_json.sql` — вкладений JSON із даними клієнта та масивом його замовлень (`JSON_OBJECT` + `JSON_ARRAYAGG`)
